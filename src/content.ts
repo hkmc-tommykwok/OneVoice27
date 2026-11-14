@@ -89,7 +89,7 @@ export const content = {
     subtitle: "同一個聲音在人們所在的每一個螢幕、每一個頻率上與他們相遇。",
     items: [
       {
-        title: "華安聯合會提供三個實用工具裝備信徒",
+        title: "華安聯合會提供三個實用手機app工具裝備信徒",
         href: "https://hkmcadventist.org/%e8%8f%af%e5%ae%89%e8%81%af%e5%90%88%e6%9c%83%e8%b3%87%e6%ba%90%e7%b6%b2%e5%85%a8%e6%96%b0%e7%9a%84%e9%a0%81%e9%9d%a2/",
         image: "news-bible-study-app.jpg",
        },
