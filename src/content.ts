@@ -18,9 +18,9 @@ export const content = {
     eyebrow: "萬眾一心",
     title: "為眾人點亮我們的光",
     people: "個人",
-    peopleCount: 7665,
+    peopleCount: 7809,
     groups: "群體",
-    groupsCount: 2045,
+    groupsCount: 2104,
   },
   participate: {
     eyebrow: "與我們一起參與",
@@ -88,6 +88,21 @@ export const content = {
     title: "每個平台都成為聲音",
     subtitle: "同一個聲音在人們所在的每一個螢幕、每一個頻率上與他們相遇。",
     items: [
+      {
+        title: "華安聯合會提供三個實用工具裝備信徒",
+        href: "https://hkmcadventist.org/%e8%8f%af%e5%ae%89%e8%81%af%e5%90%88%e6%9c%83%e8%b3%87%e6%ba%90%e7%b6%b2%e5%85%a8%e6%96%b0%e7%9a%84%e9%a0%81%e9%9d%a2/",
+        image: "news-bible-study-app.jpg",
+       },
+       {
+        title: "奇妙真相副主席羅斯牧師到港培訓港澳區會傳道同工",
+        href: "https://hkmcadventist.org/%e3%80%8a%e5%a5%87%e5%a6%99%e7%9c%9f%e7%9b%b8%e3%80%8b%e5%89%af%e4%b8%bb%e5%b8%ad%e7%be%85%e6%96%af%e7%89%a7%e5%b8%ab%e5%9f%b9%e8%a8%93%e5%8d%80%e6%9c%83%e6%95%99%e7%89%a7%e5%90%8c%e5%b7%a5/",
+        image: "news-amazingfacts-pr-ross-training.jpg",
+       },
+       {
+        title: "港澳區會越洋邀請到奇妙真相副主席簡羅斯牧師主講「第46屆帳棚大會」",
+        href: "https://hkmcadventist.org/%e7%ac%ac46%e5%b1%86%e5%b8%b3%e6%a3%9a%e5%a4%a7%e6%9c%83/",
+        image: "news-46th-camp-meeting.jpg",
+      },
       {
         title: "港澳區會舉行「我願去 - 同聲傳揚27」2027計劃會",
         href: "https://hkmcadventist.org/%e6%b8%af%e6%be%b3%e5%8d%80%e6%9c%83%e3%80%8a%e6%88%91%e9%a1%98%e5%8e%bb-%e5%90%8c%e8%81%b2%e5%82%b3%e6%8f%9a27%e3%80%8b2027%e8%a8%88%e5%8a%83%e6%9c%83/",
