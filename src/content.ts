@@ -6,7 +6,56 @@ export const content = {
       { label: "參與行動", href: "#participate" },
       { label: "最新消息", href: "#news" },
       { label: "資源中心", href: "#resources" },
+      { label: "新書", href: "/allthingsnewbook" },
     ],
+  },
+  bookNav: {
+    links: [
+      { label: "這是什麼？", href: "#about" },
+      { label: "參與行動", href: "#get-involved" },
+      { label: "最新消息", href: "#news" },
+      { label: "資源中心", href: "#resources" },
+      { label: "主頁", href: "/" },
+    ],
+  },
+  book: {
+    hero: {
+      eyebrow: "不只是一本書",
+      title: "一切更新",
+      lead: "如果關於未來的答案，此刻就掌握在您手中？如果最美好的事物並非已成過去，而是尚在前方，且正循著一項早已揭示的藍圖逐步展開，那會如何？數世紀前，但以理與約翰留下了信息，極其精確地預見了歷史的走向，以及我們正邁向何方。這些預言不僅談及未來將發生的事，也論及此刻正活生生在我們眼前上演的種種事件。",
+      cta: "立即閱讀",
+    },
+    intro: {
+      body: "《一切都更新：希望的預言》向你介紹一個跨越世紀、帝國與文化，卻絲毫未減其時代意義的信息。在這裡，你將發現聖經預言並非難以理解的謎題，而是上帝對世界旨意前後一貫的啟示。這些書頁揭示善與惡之間的大爭戰，並指向耶穌基督——祂是每個人所能擁有最好的朋友、救主和領袖，能賦予當下生命意義，也賜下對未來的盼望。愛終必得勝，公義終必戰勝邪惡，苦難終將結束。",
+      steps: ["閱讀新書", "獻上禱告", "分享信息"],
+      closing: "真正的問題已不再是明天會發生什麼，而是你將如何回應即將發現的真理。每個人都被呼召作出抉擇。未來早在臨到之前便已開始：它始於你決定認識那位早已掌管未來的主。敞開心思、懷著願意的心翻開這本書，讓書頁更新你的盼望，改變你看世界的方式，並預備你迎接上帝使一切都更新的那一天。",
+    },
+    involved: {
+      eyebrow: "參與行動",
+      title: "希望的預言",
+      subtitle: "個人作好預備，並分享《一切都更新》",
+      cards: [
+        {
+          title: "關於作者",
+          body: "SHANE ANDERSON 是作家、聖經教師及講員，善於將聖經預言闡釋得清晰、貼近時代，讓當代讀者易於理解。",
+          image: "/book-author.jpg",
+        },
+        {
+          title: "下載電子書",
+          body: "",
+          link: "下載 PDF",
+          href: "https://www.sdabible.org/api/library/assets/19903",
+          image: "/book-download.jpg",
+        },
+        {
+          title: "希望在這裡啟航",
+          body: "",
+          link: "耶穌如何使你的生命煥然一新？",
+          href: "https://allthingsnew.info/",
+          image: "/book-hope.jpg",
+        },
+      ],
+    },
   },
   hero: {
     eyebrow: "全球合一運動",
