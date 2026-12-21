@@ -38,6 +38,8 @@ export const content = {
         {
           title: "關於作者",
           body: "SHANE ANDERSON 是作家、聖經教師及講員，善於將聖經預言闡釋得清晰、貼近時代，讓當代讀者易於理解。",
+          link: "",
+          href: "",
           image: "/book-author.jpg",
         },
         {
