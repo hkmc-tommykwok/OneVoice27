@@ -52,7 +52,7 @@ export default function Navbar() {
     }
     // 內部路由連結（如 /、/allthingsnewbook）
     return (
-      <Link key={link.href} to={link.href} onClick={() => setOpen(false)} className={linkCls}>
+      <Link key={link.href} to={link.href} onClick={() => setOpen(false)} className={`${linkCls} self-center md:self-auto`}>
         {link.label}
       </Link>
     );
