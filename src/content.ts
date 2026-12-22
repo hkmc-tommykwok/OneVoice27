@@ -170,11 +170,6 @@ export const content = {
         image: "news-gc-president-allthingsnew-book.jpg",
        },
       {
-        title: "全球總會會長柯勒爾牧師發表影片推薦新書「一切都更新」",
-        href: "https://www.facebook.com/reel/1460997548934156",
-        image: "news-gc-president-allthingsnew-book.jpg",
-       },
-      {
         title: "港澳區弟兄姊妹簽名支持「同聲傳揚27」行動",
         href: "https://photos.app.goo.gl/dMt2ANuCnK9NNGy66",
         image: "news-onevoice27-sign-board.jpg",
