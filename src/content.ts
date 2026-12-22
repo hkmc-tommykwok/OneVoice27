@@ -140,6 +140,46 @@ export const content = {
     subtitle: "同一個聲音在人們所在的每一個螢幕、每一個頻率上與他們相遇。",
     items: [
       {
+        title: "新書《一切都更新：希望的預言》全球推出，立即下載電子版",
+        href: "https://onevoice27.hk/allthingsnewbook",
+        image: "news-onevoice27-allthingsnewbook.jpg",
+       },
+      {
+        title: "同聲傳揚27月曆新鮮出爐，月曆中有每日經文",
+        href: "https://www.facebook.com/photo/?fbid=10165471822977559&set=a.441105247558",
+        image: "news-onevoice27-calendar2027.jpg",
+       },
+      {
+        title: "2026年港澳區會年議會推動扎根聖經，專注使命以同一聲音向世界傳揚耶穌",
+        href: "https://hkmcadventist.org/2026%e5%b9%b4%e6%b8%af%e6%be%b3%e5%8d%80%e6%9c%83%e5%b9%b4%e8%ad%b0%e6%9c%83/",
+        image: "news-hkmc-allthingsnew-annual-meeting-2026.jpg",
+       },
+      {
+        title: "2027年晨鐘課《遇見真實的耶穌》邀請了來自港台及海外共24位華人牧長撰寫",
+        href: "https://www.facebook.com/share/p/1GJR8bw4h5/",
+        image: "news-meeting-real-Jesus-book.jpg",
+       },
+      {
+        title: "為期兩天的華安聯合會2026年議會呼應全球總會推動的「同聲傳揚27」",
+        href: "https://chumsda.org/departmentals/news/4/1228",
+        image: "news-chum-allthingsnew-annual-meeting-2026.jpg",
+       },
+      {
+        title: "全球總會會長柯勒爾牧師發表影片推薦新書「一切都更新」",
+        href: "https://www.facebook.com/reel/1460997548934156",
+        image: "news-gc-president-allthingsnew-book.jpg",
+       },
+      {
+        title: "全球總會會長柯勒爾牧師發表影片推薦新書「一切都更新」",
+        href: "https://www.facebook.com/reel/1460997548934156",
+        image: "news-gc-president-allthingsnew-book.jpg",
+       },
+      {
+        title: "港澳區弟兄姊妹簽名支持「同聲傳揚27」行動",
+        href: "https://photos.app.goo.gl/dMt2ANuCnK9NNGy66",
+        image: "news-onevoice27-sign-board.jpg",
+       },
+      {
         title: "華安聯合會提供三個實用手機app工具裝備信徒",
         href: "https://hkmcadventist.org/%e8%8f%af%e5%ae%89%e8%81%af%e5%90%88%e6%9c%83%e8%b3%87%e6%ba%90%e7%b6%b2%e5%85%a8%e6%96%b0%e7%9a%84%e9%a0%81%e9%9d%a2/",
         image: "news-bible-study-app.jpg",
